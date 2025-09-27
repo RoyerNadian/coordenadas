@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sistema de coordenadas - Ministerio Público de Panamá */
+
+@layer base {
+  :root {
+    /* Colores principales del sistema */
+    --background: 216 20% 98%;
+    --foreground: 210 24% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 24% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 24% 10%;
+
+    /* Azul institucional */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Verde para confirmaciones */
+    --secondary: 151 67% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Grises del sistema */
+    --muted: 214 32% 95%;
+    --muted-foreground: 215 25% 45%;
+
+    --accent: 214 32% 95%;
+    --accent-foreground: 210 24% 10%;
+
+    /* Estado de error */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 217 91% 60%;
+
+    /* Fondos del sistema */
+    --app-background: 216 20% 98%;
+    --sidebar-background: 0 0% 100%;
+    --form-background: 214 32% 98%;
+    
+    /* Sombras profesionales */
+    --shadow-card: 0 1px 3px rgba(0,0,0,0.02), 0 4px 16px rgba(0,0,0,0.04);
+    --shadow-elevated: 0 4px 24px rgba(0,0,0,0.08);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 24% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 217 33% 17%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 217 33% 17%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 151 67% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 17%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 217 91% 60%;
+    
+    --app-background: 210 24% 10%;
+    --sidebar-background: 217 33% 17%;
+    --form-background: 220 16% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
