@@ -3,7 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
-import { supabase } from "@/integrations/supabase/client";
+import { insforge } from "@/integrations/insforge/client";
 
 interface CoordinateFormProps {
   coordinates: string;
@@ -35,12 +35,12 @@ const CoordinateForm = ({ coordinates, onCoordinatesChange, onClearMarkers }: Co
     }
 
     try {
-      const { error } = await supabase
+      const { error } = await insforge.database
         .from('coordinates')
-        .insert({
+        .insert([{
           carpeta: carpeta.trim(),
           coordenadas: coordinates.trim()
-        });
+        }]);
 
       if (error) {
         throw error;
